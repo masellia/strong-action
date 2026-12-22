@@ -1,5 +1,50 @@
 - year: 2026
   papers:
+    - title: "Asymmetric binary modelling beyond vacuum GR: the interplay between scalar cloud and scalar charge"
+      date: "18 Dec 2026"
+      arxiv: "2612.31478"
+      authors: "Maselli, Andrea, Purllant, Jack, Sotiriou, Thomas P."
+      inspire: "https://inspirehep.net/literature/3246202"
+      bibtex: |
+        @article{Maselli:2026lhf,
+            author = "Maselli, Andrea and Purllant, Jack and Sotiriou, Thomas P.",
+            title = "{Asymmetric binary modelling beyond vacuum GR: the interplay between scalar cloud and scalar charge}",
+            eprint = "2612.31478",
+            archivePrefix = "arXiv",
+            primaryClass = "gr-qc",
+            month = "12",
+            year = "2026"
+        }
+    - title: "Multiband observations of asymmetric binaries with LISA and LGWA: prospects for fundamental physics"
+      date: "01 Dec 2026"
+      arxiv: "2612.02597"
+      authors: "Gliorio, Sara, Barsanti, Susanna, Maselli, Andrea, Sotiriou, Thomas P., Speri, Lorenzo, Tissino, Jacopo"
+      inspire: "https://inspirehep.net/literature/3236800"
+      bibtex: |
+        @article{Gliorio:2026hou,
+            author = "Gliorio, Sara and Barsanti, Susanna and Maselli, Andrea and Sotiriou, Thomas P. and Speri, Lorenzo and Tissino, Jacopo",
+            title = "{Multiband observations of asymmetric binaries with LISA and LGWA: prospects for fundamental physics}",
+            eprint = "2612.02597",
+            archivePrefix = "arXiv",
+            primaryClass = "gr-qc",
+            month = "12",
+            year = "2026"
+        }
+    - title: "Relativistic dynamical friction and accretion for Kerr black holes"
+      date: "23 Nov 2026"
+      arxiv: "2611.31061"
+      authors: "Speeney, Nicholas, Mitra, Soumodeep, Berti, Emanuele, Maselli, Andrea, Chakraborty, Sumanta"
+      inspire: "https://inspirehep.net/literature/3233366"
+      bibtex: |
+        @article{Speeney:2026mve,
+            author = "Speeney, Nicholas and Mitra, Soumodeep and Berti, Emanuele and Maselli, Andrea and Chakraborty, Sumanta",
+            title = "{Relativistic dynamical friction and accretion for Kerr black holes}",
+            eprint = "2611.31061",
+            archivePrefix = "arXiv",
+            primaryClass = "gr-qc",
+            month = "11",
+            year = "2026"
+        }
     - title: "Excitation factors and exceptional points of Kerr-de Sitter quasinormal modes"
       date: "02 Sep 2026"
       arxiv: "2609.03009"
